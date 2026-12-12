@@ -1621,6 +1621,15 @@ def _routes_sections(bus):
         info = " · ".join([x for x in (ti.get("addr"), ti.get("tel"), ti.get("date")) if x])
         secs.append(("터미널 안내", "", f'<p class="desc">{esc(ti["name"])} — {esc(info)}</p>'
                      + (f'<p class="links"><a href="{esc(ti["kakao"])}" target="_blank" rel="nofollow noopener">카카오맵</a></p>' if ti.get("kakao") else "")))
+    tn = bus.get("TERM_NOTE")
+    if isinstance(tn, str) and tn.strip():
+        links = ('<p class="links">'
+                 '<a href="https://www.bustago.or.kr/" target="_blank" rel="nofollow noopener">버스타고 예매</a> · '
+                 '<a href="https://www.tmoneygo.com/" target="_blank" rel="nofollow noopener">티머니GO</a> · '
+                 '<a href="https://www.kobus.co.kr/" target="_blank" rel="nofollow noopener">코버스</a> · '
+                 '<a href="https://www.korail.com/" target="_blank" rel="nofollow noopener">코레일</a></p>')
+        secs.append(("시외·고속버스 출발·예매 안내", "터미널 시간표를 싣지 않아 공식 예매처 확인을 안내합니다.",
+                     f'<p class="desc">{esc(tn)}</p>' + links))
     tr = [x for x in (bus.get("TERM_ROUTES") or []) if isinstance(x, dict)]
     if tr:
         rows = []

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>구리시 생활정보 | 병의원·약국·마트·놀이터 __NP__곳 · 축제·공연 __NE__건</title>
-<meta name="description" content="구리시 생활 정보를 한 장에. 병의원·약국 __NC__, 마트·편의·전통시장 __NM__, 운동·체육 __NF__, 놀이터·키즈카페 __NK__곳, 구리시청에서 차로 3시간 안 아이 나들이 __NJ__곳(__J1__·__J2__·__J3__), 축제·공연·전시 __NE__건, 12월 할인·이벤트 __ND__개 브랜드(__NS__개 지점), 구리 시내버스 __NB__개 노선까지 2026년 12월 12일 기준 공개 자료와 지도 교차확인으로 정리했습니다.">
+<meta name="description" content="구리시 생활 정보를 한 장에. 병의원·약국 __NC__, 마트·편의·전통시장 __NM__, 운동·체육 __NF__, 놀이터·키즈카페 __NK__곳, 구리시청에서 차로 3시간 안 아이 나들이 __NJ__곳(__J1__·__J2__·__J3__), 축제·공연·전시 __NE__건, 12월 할인·이벤트 __ND__개 브랜드(__NS__개 지점), 구리 시내버스 __NB__개 노선까지 2026년 12월 13일 기준 공개 자료와 지도 교차확인으로 정리했습니다.">
 <meta name="keywords" content="구리, 구리시, 교문동, 수택동, 인창동, 동구동, 갈매동, 아천동, 동구릉, 구리한강시민공원, 장자호수공원, 구리타워, 고구려대장간마을, 아차산, 구리 병원, 야간병원, 소아과, 아이랑 갈만한곳, 마트 휴무일, 축제, 구리아트홀, 시내버스 시간표">
 <meta name="theme-color" content="#f5f6f2">
 <meta property="og:type" content="website">
@@ -849,6 +849,10 @@ footer .fnote{flex:1 1 100%;margin:0;font-size:11.5px;line-height:1.6;color:var(
   *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
 }
 .nstop-guide{font-size:12.5px!important;font-weight:400!important;color:var(--muted)!important;line-height:1.65!important;margin:0 0 12px!important;padding:0 2px}
+.termnote{margin:0 0 12px;padding:11px 13px;border:1px solid var(--line);border-radius:14px;background:#fff;box-shadow:var(--sh1)}
+.termnote b{display:block;font-size:13px;font-weight:800;color:var(--ink);letter-spacing:-.02em}
+.termnote p{margin:4px 0 0;font-size:12.5px;line-height:1.65;color:var(--muted);letter-spacing:-.01em}
+.termnote a{color:#2f6b8f;font-weight:700;text-decoration:underline;text-underline-offset:2px}
 </style>
 <style>
 /* ── 구리 추가 ─────────────────────────────── */
@@ -1797,6 +1801,8 @@ const ROUTE_NOS = ["6","33","50","51","52","53","55","57","60","S1","S2","100","
    · 실제 좌석·등급·요금은 예매 페이지에서 날짜와 시간을 골라 확인합니다. */
 const TERM_INFO = {"name": "구리역 시외버스정류장", "addr": "경기 구리시 건원대로 10", "tel": "", "date": "2026. 12. 12."};
 const TERM_ROUTES = [];
+/* 시외·고속버스 안내 — 노선 시간표를 싣지 않은 사이트는 공식 예매처에서 확인하도록 안내한다 */
+const TERM_NOTE = '<div class="termnote"><b>시외·고속버스</b><p>구리역 시외버스정류장(경기 구리시 건원대로 10)에서 출발하는 시외·고속버스는 출발 시각과 예매 가능 여부를 <a href="https://www.bustago.or.kr/" target="_blank" rel="noopener">버스타고</a>·<a href="https://www.tmoneygo.com/" target="_blank" rel="noopener">티머니GO</a> 등 공식 예매처에서 확인하세요. 노선과 배차는 계절·요일에 따라 달라질 수 있습니다.</p></div>';
 const TERM_BOOK = {
   kobus: 'https://www.kobus.co.kr/mrs/rotinf.do',
   bustago: 'https://www.bustago.or.kr/newweb/kr/ticket/ticket.do',
@@ -2249,8 +2255,8 @@ function renderSubs(){
   if (state.tier === 'bus'){
     el.subs.classList.add('on');
     el.subs.innerHTML = chipRow(null, TIERS.find(x => x.id === 'bus').subs
-      .filter(([id]) => id === 'city' || busCount(id) > 0)
-      .map(([id, label]) => [id, label, busCount(id), state.sub === id]), 'sub', 'split2');
+      .filter(([id]) => id === 'city' || id === 'inter')
+      .map(([id, label]) => [id, label, busCount(id) > 0 ? busCount(id) : '안내', state.sub === id]), 'sub', 'split2');
     return;
   }
   if (state.tier === 'events'){
@@ -2666,6 +2672,7 @@ function renderCity(){
   const cards = rows.map(cityRouteCard).join('');
   el.list.innerHTML = nsShell()
     + `<h2 class="grp" style="--tint:#e8f1f6;--c:#2f6b8f"><span class="gi">${svg('bus')}</span>구리 버스 ${rows.length}개 노선<span class="gn">첫차 · 막차</span><span class="rule"></span></h2>`
+    + TERM_NOTE
     + `<p class="nstop-guide" style="margin:0 0 10px">${B_NOTE_CITY}</p>`
     + `<div class="grid">${cards}</div>`
     + `<p class="nstop-upd" style="margin-top:14px">출처 · ${B_SRC_CITY}</p>`;
@@ -2782,6 +2789,8 @@ function termBind(){
 function renderInter(){
   nstopStop();
   el.count.innerHTML = '';
+  /* 시외·고속 시간표를 싣지 않은 사이트는 안내 문구만 보여 준다 */
+  if (!TERM_ROUTES.length){ el.list.innerHTML = TERM_NOTE; return; }
   el.list.innerHTML = termUI();
   termListRender();
   termBind();
