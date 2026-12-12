@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>구리시 버스 시간표 — 시내버스 노선·정류장·첫차 막차 | 구리시 생활정보</title>
+<meta name="description" content="구리시 시내·광역버스 노선과 정류장, 첫차·막차를 정리했습니다. 버스 탈 때 바로 찾아볼 수 있게 노선별 정류장 순서까지 표로 옮겼습니다.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://seosan-info.github.io/guri/guide/bus/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="구리시 버스 시간표 — 시내버스 노선·정류장·첫차 막차 | 구리시 생활정보">
+<meta property="og:description" content="구리시 시내·광역버스 노선과 정류장, 첫차·막차를 정리했습니다. 버스 탈 때 바로 찾아볼 수 있게 노선별 정류장 순서까지 표로 옮겼습니다.">
+<meta property="og:url" content="https://seosan-info.github.io/guri/guide/bus/">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<style>
+:root{--ink:#16211c;--ink2:#3d4a44;--muted:#79847e;--paper:#fff;--bg:#f5f6f2;
+--line:#e3e7e1;--line2:#edf0ea;--green:#1f6b52;--green-d:#155141;--green-s:#e8f2ec;
+--gold:#a97512;--gold-s:#fbf2dd;--blue:#2f5f9e;--blue-s:#eaf0f9}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);line-height:1.6;font-size:15px;
+font-family:"Pretendard","Pretendard Variable",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
+letter-spacing:-.012em;-webkit-font-smoothing:antialiased}
+a{color:var(--green)}
+.wrap{max-width:880px;margin:0 auto;padding:0 16px}
+header.top{background:var(--paper);border-bottom:1px solid var(--line)}
+header.top .wrap{padding:12px 16px}
+header.top .back{display:inline-block;font-size:13px;font-weight:700;text-decoration:none;color:var(--green)}
+header.top .site{margin:6px 0 0;font-size:12px;color:var(--muted)}
+main{padding:22px 0 40px}
+h1{font-size:21px;line-height:1.36;margin:0 0 10px;word-break:keep-all}
+.lead{margin:0 0 6px;color:var(--ink2);font-size:14px;word-break:keep-all}
+.stamp{margin:0 0 18px;font-size:12px;color:var(--muted)}
+nav.toc{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:0 0 20px}
+nav.toc b{display:block;font-size:12px;color:var(--muted);margin:0 0 6px;font-weight:700}
+nav.toc ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+nav.toc a{display:inline-block;padding:5px 10px;border-radius:999px;background:var(--green-s);
+text-decoration:none;font-size:12.5px;font-weight:700;color:var(--green-d)}
+h2{font-size:17px;margin:26px 0 8px;padding-top:8px;border-top:1px solid var(--line);word-break:keep-all}
+h2 .n{font-size:13px;font-weight:700;color:var(--gold);margin-left:4px}
+h3{font-size:14.5px;margin:16px 0 6px;color:var(--ink2);word-break:keep-all}
+h3 .n{font-size:12.5px;font-weight:700;color:var(--muted);margin-left:4px}
+p.note,div.note{font-size:12.5px;color:var(--muted);margin:6px 0 12px;word-break:keep-all}
+ul.list{list-style:none;margin:0;padding:0}
+ul.list>li{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:0 0 8px}
+.nm{font-size:15px;font-weight:800;word-break:keep-all;overflow-wrap:anywhere}
+.meta,.addr,.hours,.desc,.fee,.age{font-size:13px;color:var(--ink2);margin:2px 0 0;overflow-wrap:anywhere;word-break:keep-all}
+.meta{color:var(--muted);font-size:12.5px}
+.tel{font-size:13px;margin:3px 0 0;overflow-wrap:anywhere}
+.tel a{font-weight:700;text-decoration:none;color:var(--green-d)}
+.badges{list-style:none;display:flex;flex-wrap:wrap;gap:4px;margin:5px 0 0;padding:0}
+.badges li{font-size:11.5px;font-weight:700;color:var(--gold);background:var(--gold-s);
+border-radius:5px;padding:2px 6px}
+.links{margin:7px 0 0;font-size:12.5px;display:flex;gap:6px;flex-wrap:wrap}
+.links a{display:inline-block;padding:3px 9px;border-radius:999px;border:1px solid var(--green-s);
+background:var(--green-s);color:var(--green-d);text-decoration:none;font-weight:700}
+.scrollwrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:12px;background:var(--paper);margin:0 0 12px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{padding:7px 9px;border-bottom:1px solid var(--line2);text-align:left;vertical-align:top;white-space:nowrap}
+th{background:#fafbf8;font-size:12px;color:var(--ink2)}
+td.w{white-space:normal;min-width:120px}
+td.cell{white-space:normal;overflow-wrap:anywhere}
+.sum{list-style:none;padding:0;margin:0 0 16px;display:grid;gap:6px}
+.sum li{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:13.5px}
+.sum b{color:var(--gold)}
+.card{display:block;background:var(--paper);border:1px solid var(--line);border-radius:12px;
+padding:11px 13px;margin:0 0 8px;text-decoration:none;color:inherit}
+.card b{display:block;font-size:15px;font-weight:800}
+.card span{display:block;font-size:12.5px;color:var(--muted);margin-top:2px}
+.card em{font-style:normal;color:var(--gold);font-weight:800}
+footer{border-top:1px solid var(--line);background:var(--paper);padding:20px 0 34px;font-size:13px;color:var(--muted)}
+footer h2{font-size:13.5px;border-top:0;margin:0 0 8px;padding:0;color:var(--ink2)}
+footer ul{list-style:none;margin:0 0 14px;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+footer ul a{display:inline-block;padding:5px 10px;border-radius:999px;background:var(--green-s);
+color:var(--green-d);text-decoration:none;font-weight:700;font-size:12.5px}
+footer .fine{font-size:12px;line-height:1.6;margin:0}
+@media (max-width:420px){h1{font-size:19.5px}body{font-size:14.5px}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "구리시 생활정보", "item": "https://seosan-info.github.io/guri/"}, {"@type": "ListItem", "position": 2, "name": "생활정보 가이드", "item": "https://seosan-info.github.io/guri/guide/"}, {"@type": "ListItem", "position": 3, "name": "버스노선표", "item": "https://seosan-info.github.io/guri/guide/bus/"}]}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="back" href="../../">← 구리시 생활정보 열기</a>
+<p class="site">구리시 생활정보</p>
+</div></header>
+<main><div class="wrap">
+<h1>구리시 버스노선표 — 시내버스 노선·정류장</h1>
+<p class="lead">구리시에서 타는 시내·광역버스 노선과 정류장 순서, 첫차·막차입니다. 국토교통부 TAGO에 구리시(으)로 등록된 노선만 실었습니다.</p>
+<p class="stamp">자료 기준 2026-12-12 · 원본 사이트의 자료를 그대로 옮겨 적었습니다.</p>
+<nav class="toc"><b>다른 목록 보기</b><ul><li><a href="../">📋 가이드 전체</a></li><li><a href="../hospital/">🏥 병의원·약국</a></li><li><a href="../mart/">🛒 마트·편의</a></li><li><a href="../sports/">💪 운동·체육</a></li><li><a href="../kids/">🛝 놀이터·키즈</a></li><li><a href="../trip/">🚗 아이 나들이</a></li><li><a href="../event/">🎉 축제·공연</a></li><li><a href="../deal/">🎁 내주변할인</a></li><li><a href="../bus/">🚌 버스노선표</a></li><li><a href="../dong/">🏘️ 동·읍·면별</a></li></ul></nav>
+<h2>시내버스 노선 목록</h2>
+<p class="note">노선 13개와 정류장 1,035곳입니다. 자료 기준 2026-12-12. 출처: 경기버스정보 공개자료(노선별 정류장 순서·정류장 좌표) + 국토교통부 TAGO 구리시(31120) 노선 목록 · 2026-12-12.</p>
+<div class="scrollwrap"><table>
+<thead><tr><th>노선</th><th>종류</th><th>기점</th><th>종점</th><th>정류장</th></tr></thead><tbody>
+<tr><td class="cell">78</td><td class="cell">일반버스</td><td class="cell">갈매역</td><td class="cell">강변역(B)</td><td class="cell">83</td></tr>
+<tr><td class="cell">75</td><td class="cell">일반버스</td><td class="cell">갈매역</td><td class="cell">석계역1번출구A</td><td class="cell">57</td></tr>
+<tr><td class="cell">1680</td><td class="cell">직행좌석버스</td><td class="cell">갈매역</td><td class="cell">잠실광역환승센터</td><td class="cell">31</td></tr>
+<tr><td class="cell">75-1</td><td class="cell">일반버스</td><td class="cell">갈매역</td><td class="cell">화랑대역5번출구</td><td class="cell">43</td></tr>
+<tr><td class="cell">G1690</td><td class="cell">직행좌석버스</td><td class="cell">갈매역</td><td class="cell">잠실광역환승센터</td><td class="cell">19</td></tr>
+<tr><td class="cell">680</td><td class="cell">일반버스</td><td class="cell">구리수택차고지</td><td class="cell">한라비발디후문</td><td class="cell">83</td></tr>
+<tr><td class="cell">79</td><td class="cell">일반버스</td><td class="cell">구리수택차고지</td><td class="cell">별내역2번.3번.5번출구.광역환승센터</td><td class="cell">88</td></tr>
+<tr><td class="cell">93</td><td class="cell">일반버스</td><td class="cell">대성리</td><td class="cell">강변역(A)</td><td class="cell">165</td></tr>
+<tr><td class="cell">51</td><td class="cell">일반버스</td><td class="cell">구리수택차고지</td><td class="cell">경동시장앞</td><td class="cell">72</td></tr>
+<tr><td class="cell">95</td><td class="cell">일반버스</td><td class="cell">다산차고지</td><td class="cell">강변역(B)</td><td class="cell">92</td></tr>
+<tr><td class="cell">1115-6</td><td class="cell">직행좌석버스</td><td class="cell">농수산물시장</td><td class="cell">잠실광역환승센터</td><td class="cell">45</td></tr>
+<tr><td class="cell">1650</td><td class="cell">직행좌석버스</td><td class="cell">구리수택차고지</td><td class="cell">안양역</td><td class="cell">65</td></tr>
+<tr><td class="cell">92</td><td class="cell">일반버스</td><td class="cell">내촌차고지대기(미정차)</td><td class="cell">강변역(B)</td><td class="cell">192</td></tr>
+</tbody></table></div>
+<h2>노선별 정류장</h2>
+<h3>노선별 정류장 순서</h3>
+<p class="nm" style="margin-top:12px">78번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>갈매역 → 강변역(B)</b> (83개 정류장) — 갈매역 · 갈매역.아이파크 · 담터 · 한라비발디후문 · 한라비발디정문 · 갈매아이파크상가앞 · 갈매멀티스포츠센터.단독2단지앞 · 갈매와이시티.갈매초교 · 갈매순환삼거리.갈매6단지 · 갈매더샵후문 · 갈매고입구.푸르지오후문 · 갈매고등학교.도당굿전수관 · 갈매스타힐스후문 · 솔샘교회 · 구리시립묘지관리사무소 · 산마루마을 · 구리해오름교회 · 구리시립묘지 · 돌무들 · 샘말.성신양회 · 동창마을.해모로.어울림아파트 · 시립동구어린이집 · 우리나라최대왕릉군인동구릉 · 동구릉역3번출구.건영.성원아파트 · 동구릉역2번출구.최촌마을 · 배탈고개.일신건영아파트 · 인창동행정복지센터.문화센터 · 교문사거리.인창초교 · 교문사거리 · 구리세무서입구.금호아파트 · 구리시청.구리아트홀 · 정각사입구 · 구리경찰서 · 한다리마을 · 아치울마을 · 챔피언스파크.동사골 · 우미내검문소.고구려대장간마을 · 워커힐입구 · 워커힐아파트.광장동 · 광나루역.극동아파트 · 광장동현대아파트앞 · 현대아파트앞 · 강변역(B) · 현대아파트앞 · 광장동현대아파트앞 · 광나루역.극동아파트 · 워커힐아파트앞 · 우미내검문소.고구려대장간마을 · 챔피언스파크.동사골 · 아치울마을 · 한다리마을 · 도리미.구리경찰서 · 정각사입구 · 도림초교.이문안 · 구리시청.구리아트홀 · 구리세무서입구.금호아파트 · 삼육고교.구리소방서 · 교문사거리.한양대구리병원후문 · 인창동행정복지센터.문화센터 · 배탈고개.일신건영아파트 · 동구릉역1번출구.최촌마을 · 동구릉역4번출구.구리문화원.원일가대라곡아파트 · 우리나라최대왕릉군인동구릉 · 인창어울림아파트정문 · 동창마을.해모로.어울림아파트 · 샘말.성신양회 · 돌무들 · 사노동.안말 · 구리시립묘지하단 · 산마루마을 · 구리시립묘지관리사무소 · 솔샘교회 · 갈매스타힐스후문 · 갈매고등학교 · 갈매고입구.푸르지오후문 · 갈매푸르지오.갈매더샵후문 · 갈매순환삼거리.푸르지오정문 · 갈매초등학교 · 갈매멀티스포츠센터.단독2단지앞 · 갈매아이파크상가앞 · 갈매1.2단지.이스트힐정문 · 한라비발디후문 · 담터</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EA%B5%AC%EB%A6%AC%2078%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">75번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>갈매역 → 석계역1번출구A</b> (57개 정류장) — 갈매역 · 갈매역.아이파크 · 담터 · 갈매술막사거리 · 갈매교차로 · 협동마을 · 한라비발디후문 · 갈매2단지.이스트힐후문 · 산마루초교.갈매1단지 · 갈매중학교 · 갈매멀티스포츠센터.단독2단지앞 · 갈매와이시티.갈매초교 · 갈매순환삼거리.갈매6단지 · 갈매더샵아파트.갈매6단지 · 범데미.갈매더샵 · 보현사 · 중랑경찰서후문 · 새우개마을 · 신내능마을 · 신내데시앙아파트후문 · 서울의료원후문 · 봉화산역2번출구 · 화랑대역5번출구 · 화랑대역2번출구 · 경춘선숲길.토끼굴앞 · 서울생활사박물관.농협앞 · 태릉입구역1번출구 · 월릉교앞.한진한화그랑빌아파트 · 석계역2번출구 · 석계역1번출구A · 석계역4번출구 · 태릉입구역8번출구 · 태릉입구역7번출구.서울생활사박물관 · 주유소앞다운복지관 · 화랑대역1번출구 · 화랑대역6번출구 · 봉화산역3번출구 · 서울의료원후문 · 신내데시앙아파트후문 · 신내능마을 · 중랑경찰서후문 · 보현사 · 범데미.갈매더샵 · 갈매더샵아파트 · 갈매순환삼거리.푸르지오정문 · 갈매초등학교 · 갈매멀티스포츠센터.단독2단지앞 · 갈매중학교.갈매스타힐스정문 · 산마루초교.갈매1단지 · 갈매2단지.이스트힐후문 · 한라비발디후문 · 갈매술막사거리 · 갈매교차로 · 협동마을 · 갈매술막사거리 · 담터 · 갈매역(종점)</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EA%B5%AC%EB%A6%AC%2075%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">1680번 <span class="meta">직행좌석버스</span></p>
+<p class="desc"><b>갈매역 → 잠실광역환승센터</b> (31개 정류장) — 갈매역 · 갈매아이파크상가앞 · 갈매1.2단지.이스트힐정문 · 갈매2단지.이스트힐후문 · 산마루초교.갈매1단지 · 갈매중학교 · 갈매멀티스포츠센터.단독2단지앞 · 갈매와이시티.갈매초교 · 갈매순환삼거리.갈매6단지 · 갈매더샵아파트.갈매6단지 · 범데미.갈매더샵 · 우디안아파트114동앞 · 새솔초등학교 · 신내데시앙포레아파트정문앞 · 신내데시앙포레아파트220동앞 · 당너머 · 중랑공영차고지.신내역 · 신내능마을 · 잠실광역환승센터 · 중랑경찰서후문 · 보현사 · 범데미.갈매더샵 · 갈매더샵아파트 · 갈매순환삼거리.푸르지오정문 · 갈매초등학교 · 갈매멀티스포츠센터.단독2단지앞 · 갈매아이파크상가앞 · 갈매1.2단지.이스트힐정문 · 한라비발디후문 · 담터 · 갈매역</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EA%B5%AC%EB%A6%AC%201680%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">75-1번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>갈매역 → 화랑대역5번출구</b> (43개 정류장) — 갈매역 · 갈매역.아이파크 · 담터 · 갈매술막사거리 · 갈매교차로 · 협동마을 · 한라비발디후문 · 한라비발디정문 · 갈매아이파크상가앞 · 갈매멀티스포츠센터.단독2단지앞 · 갈매와이시티.갈매초교 · 갈매순환삼거리.갈매6단지 · 갈매더샵아파트.갈매6단지 · 범데미.갈매더샵 · 보현사 · 중랑경찰서후문 · 새우개마을 · 신내능마을 · 신내데시앙아파트후문 · 서울의료원후문 · 봉화산역2번출구 · 화랑대역5번출구 · 화랑대역6번출구 · 봉화산역3번출구 · 서울의료원후문 · 신내데시앙아파트후문 · 신내능마을 · 중랑경찰서후문 · 보현사 · 범데미.갈매더샵 · 갈매더샵아파트 · 갈매순환삼거리.푸르지오정문 · 갈매초등학교 · 갈매멀티스포츠센터.단독2단지앞 · 갈매아이파크상가앞 · 갈매1.2단지.이스트힐정문 · 한라비발디후문 · 갈매술막사거리 · 갈매교차로 · 협동마을 · 갈매술막사거리 · 담터 · 갈매역</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EA%B5%AC%EB%A6%AC%2075-1%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">G1690번 <span class="meta">직행좌석버스</span></p>
+<p class="desc"><b>갈매역 → 잠실광역환승센터</b> (19개 정류장) — 갈매역 · 갈매아이파크상가앞 · 갈매1.2단지.이스트힐정문 · 갈매2단지.이스트힐후문 · 산마루초교.갈매1단지 · 갈매중학교 · 갈매멀티스포츠센터.단독2단지앞 · 갈매와이시티.갈매초교 · 갈매순환삼거리.갈매6단지 · 갈매더샵아파트.갈매6단지 · 잠실광역환승센터 · 범데미.갈매더샵 · 갈매더샵아파트 · 갈매순환삼거리.푸르지오정문 · 갈매초등학교 · 갈매멀티스포츠센터.단독2단지앞 · 갈매아이파크상가앞 · 갈매1.2단지.이스트힐정문 · 한라비발디후문</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EA%B5%AC%EB%A6%AC%20G1690%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">680번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>구리수택차고지 → 한라비발디후문</b> (83개 정류장) — 구리수택차고지 · 수택고교.SK신일.우남아파트 · 검배사거리 · 신정형외과의원 · 수택1동행정복지센터.축산농협구리지점 · 남양시장.하이스트빌 · 새마을금고.구리시장입구 · 돌다리.구리전통시장(중) · 한양대구리병원(중) · 교문사거리(중) · 딸기원(중) · 동부제일병원.망우역사문화공원(중) · 금란교회(중) · 우림시장.망우사거리(중) · 망우역.망우지구대(중) · 상봉터미널 · 상봉신협 · 면목6거리 · 상봉역3번출구 · 망우역(중) · 망우역.망우지구대(중) · 우림시장.망우사거리(중) · 금란교회(중) · 망우동고개 · 망우동금호어울림아파트 · 서울특별시북부병원 · 양원역입구 · 양원리 · 동서울교회 · 신내역1번출구 · 신내능마을 · 중랑경찰서후문 · 보현사 · 범데미.갈매더샵 · 갈매더샵아파트 · 갈매순환삼거리.푸르지오정문 · 갈매초등학교 · 갈매멀티스포츠센터.단독2단지앞 · 갈매동행정복지센터.새마을금고앞 · 갈매역.아이파크 · 담터 · 한라비발디후문 · 한라비발디정문 · 갈매아이파크상가앞 · 갈매멀티스포츠센터.단독2단지앞 · 갈매와이시티.갈매초교 · 갈매순환삼거리.갈매6단지 · 갈매더샵아파트.갈매6단지 · 범데미.갈매더샵 · 보현사 · 중랑경찰서후문 · 신내차량사업소입구 · 동서울교회 · 양원리 · 양원역입구 · 경남아파트.서울특별시북부병원 · 망우금호어울림아파트 · 망우동고개 · 금란교회(중) · 우림시장.망우사거리(중) · 망우역.망우지구대(중) · 망우역(중) · 상봉역4번출구 · 면목6거리 · 상봉신협 · 상봉터미널 · 망우역.망우지구대(중) · 우림시장.망우사거리(중) · 금란교회(중) · 동부제일병원.망우역사문화공원(중) · 딸기원(중) · 교문사거리(중) · 한양대구리병원.새마을금고(중) · 돌다리.구리전통시장(중) · 새마을금고.구리시장입구 · 남양시장 · 수택1동행정복지센터.축산농협구리지점 · 신정형외과의원 · 수택고교.SK신일.우남아파트 · 구리수택차고지맞은편 · 환경관리사업소.구리시곤충생태관 · 적환장 · 구리수택차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EA%B5%AC%EB%A6%AC%20680%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">79번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>구리수택차고지 → 별내역2번.3번.5번출구.광역환승센터</b> (88개 정류장) — 구리수택차고지 · 수택고교.SK신일.우남아파트 · 검배사거리 · 신정형외과의원 · 수택1동행정복지센터.축산농협구리지점 · 남양시장.하이스트빌 · 새마을금고.구리시장입구 · 구리역7번출구.환승센터1번승강장 · 구리고용복지플러스센터 · 인창삼보아파트 · 동구릉역1번출구.인창주공1단지 · 동구동행정복지센터.동구릉역5번출구 · 농수산물시장 · 도농고 · 도농고앞 · 다산1동주민센터.해링턴플레이스다산파크 · 행정복지센터.남양주시복지재단 · 다산e편한세상더퍼스트.현대프리미엄아울렛 · 자연앤e편한세상3차 · e편한세상.유승한내들센트럴 · 다산선형공원 · 다산역4번출구.경기행복주택 · 다산진건데시앙.경기행복주택 · 구리왕숙체육공원입구 · 사노동.안말 · 구리시립묘지하단 · 산마루마을 · 구리시립묘지관리사무소 · 솔샘교회 · 갈매스타힐스후문 · 갈매고등학교 · 갈매고입구.푸르지오후문 · 갈매푸르지오.갈매더샵후문 · 갈매순환삼거리.푸르지오정문 · 갈매초등학교 · 갈매멀티스포츠센터.단독2단지앞 · 갈매아이파크상가앞 · 갈매1.2단지.이스트힐정문 · 한라비발디후문 · 갈매술막사거리 · 힐스테이트별내역.별내자이더스타 · 별내역2번.3번.5번출구.광역환승센터 · 별내역아이파크스위트 · 별내상업지구 · 동익미라벨 · 별내동주민센터앞.쌍용예가정문 · 별내동주민센터입구.우미린아파트 · 협동마을 · 한라비발디후문 · 한라비발디정문 · 갈매아이파크상가앞 · 갈매멀티스포츠센터.단독2단지앞 · 갈매와이시티.갈매초교 · 갈매순환삼거리.갈매6단지 · 갈매더샵후문 · 갈매고입구.푸르지오후문 · 갈매고등학교.도당굿전수관 · 갈매스타힐스후문 · 솔샘교회 · 구리시립묘지관리사무소 · 산마루마을 · 구리해오름교회 · 구리왕숙체육공원입구 · 다산하늘초.한양수자인1차후문 · 다산역4번출구.경기행복주택 · 다산선형공원 · 유승한내들센트럴.e편한세상 · e편한세상자이 · 현대프리미엄아울렛.다산e편한세상더퍼스트 · 행정복지센터.남양주시복지재단 · 다산1동주민센터.해링턴플레이스다산파크 · 도농고앞 · 도농고 · 농수산물시장 · 동구동행정복지센터.동구릉역4번출구 · 인창주공1단지.현대아파트입구 · 인창삼보아파트 · 구리고용복지플러스센터.인창중앙공원 · 구리역7번출구.환승센터.인창어반포레 · 새마을금고.구리시장입구 · 남양시장 · 수택1동행정복지센터.축산농협구리지점 · 신정형외과의원 · 수택고교.SK신일.우남아파트 · 구리수택차고지맞은편 · 환경관리사업소.구리시곤충생태관 · 적환장 · 구리수택차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EA%B5%AC%EB%A6%AC%2079%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">93번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>대성리 → 강변역(A)</b> (165개 정류장) — 대성리 · 외구운마을 · 구암동산응암마을 · 샛터교차로 · 진벌마을 · 산업연수원 · 답내전원마을 · 돌고개신포마을 · 영일빌라 · 답내초교입구 · 월산지구부영1.2단지입구 · 화광중학교.월산리 · 지현마을.남양주고등학교.화도동부출장소 · 모란공원.마석그랜드힐아파트 · 산성마을입구 · 마석역 · 청소년도움센터 · 마석성당.빌리브센트하이 · 심석중고교 · 대영빌딩.용호빌딩 · 중흥아파트 · 송라초교.신명스카이뷰.푸르지오아파트 · 보학마을.라온프라이빗아파트 · 삼신아파트 · 남양주세무서.천마산수련장 · 마석가구공단.천마산스키장입구 · 천마산휴게소.한누리요양병원 · 경성아파트 · 호평중흥S클래스.한라.주공아파트 · 한림로얄팰리스.초석빌리지 · 호만마을.호평중흥아파트 · 호평동.대주신명아파트 · 판곡초등학교.현대아이파크 · 호평체육문화센터 · 호평상업지구.이마트 · 평내호평역 · 진주아파트 · 평내농협.평내초교.대명루첸 · 평내동주민센터.남양주우체국 · 평내문화촌마을 · 장내마을.평내파출소 · 돌팍고개 · 남양주시청 · 금곡동구종점.금곡초교 · 사능입구.금곡우체국.남양주고용복지플러스센터 · 이석영광장.홍유릉.남양주고용복지플러스센터 · 경춘주택앞 · 금곡GS.신성아파트 · 장애인복지관.보훈회관.금강·명지A · 훈련장후문 · 금곡예비군훈련장.충일아파트 · 충일아파트 · 봉두메마을.부대정문 · 양정동주민센터 · 양정동사거리.양정주민센터입구 · 남양주남부경찰서.남양주제2청사.보건소.교육지원청 · 다산2동주민센터.양정초.한화아파트(중) · 도농역.동화중고교.다산플루리움(중) · 가운휴먼시아.다산효성해링턴타워.새마을금고다산본점(중) · 롯데백화점(강변역.강동방면)(중) · 새마을금고.구리시장입구 · 남양시장 · 수택1동행정복지센터.축산농협구리지점 · 신정형외과의원 · 검배사거리 · 태영데시앙 · 구리여중고.청소년문화의집 · 동명빌라 · 벌말삼거리.상록아파트 · 삼성.e편한세상아파트 · 한일아파트 · 장자호수공원역5번출구.한성3차.구리고교 · 장자호수공원역2번출구.교문.우성아파트 · 백문초교.교문중학교 · 구리경찰서 · 한다리마을 · 아치울마을 · 챔피언스파크.동사골 · 우미내검문소.고구려대장간마을 · 워커힐입구 · 워커힐아파트.광장동 · 광나루역.극동아파트 · 광장동현대아파트앞 · 현대아파트앞 · 강변역(A) · 현대아파트앞 · 광장동현대아파트앞 · 광나루역.극동아파트 · 워커힐아파트앞 · 우미내검문소.고구려대장간마을 · 챔피언스파크.동사골 · 아치울마을 · 한다리마을 · 금호아파트.구리경찰서 · 장자호수공원역1번출구.장자초중학교.동양아파트 · 장자호수공원역6번출구 · 삼성.e편한세상아파트 · 벌말삼거리.상록아파트 · 동명빌라 · 구리여중고.청소년문화의집.성광교회 · 검배사거리 · 신정형외과의원 · 수택1동행정복지센터.축산농협구리지점 · 남양시장.하이스트빌 · 새마을금고.구리시장입구 · 롯데백화점.구리역입구(중) · 가운휴먼시아.다산효성해링턴타워.새마을금고다산본점(중) · 도농역.동화중고교.다산플루리움(중) · 다산2동주민센터.양정초.한화아파트(중) · 남양주남부경찰서.남양주제2청사.보건소.교육지원청 · 양정동사거리.양정주민센터입구 · 양정동주민센터 · 봉두메마을.부대정문 · 금곡예비군훈련장.충일아파트 · 부대후문 · 장애인복지관.보훈회관.금강·명지A · 금곡GS.신성아파트 · 경춘주택앞 · 이석영광장.홍유릉.남양주고용복지플러스센터 · 홍유능후문앞 · 금곡중고등학교 · 남양주시청 · 돌팍고개 · 장내마을.평내파출소 · 평내상업지구 · 평내동주민센터.남양주우체국 · 평내농협.평내초교.대명루첸 · 진주아파트 · 궁평마을.평내호평역.신신상사 · 평내호평역 · 호평상업지구.이마트 · 호평체육문화센터 · 판곡초교.현대아이파크 · 호평동.대주신명아파트 · 호만마을.호평중흥아파트 · 한림로얄팰리스.초석빌리지 · 중흥S클래스.한라아파트.주공아파트 · 경성아파트 · 천마산휴게소.한누리요양병원 · 마석가구공단.천마산스키장입구 · 남양주세무서.천마산수련장 · 삼신아파트 · 보학마을.라온프라이빗아파트 · 송라초교.신명스카이뷰.푸르지오아파트 · 중흥아파트 · 대영빌딩.용호빌딩 · 심석중고교 · 마석성당.빌리브센트하이 · 마석역 · 산성마을입구 · 모란공원.마석그랜드힐아파트 · 지현마을.남양주고등학교.화도동부출장소 · 남양주고등학교 · 화광중학교 · 월산지구부영1.2단지입구 · 답내초교입구 · 영일빌라 · 화도낚시터.돌고개 · 답내전원마을 · 산업연수원 · 진벌마을 · 샛터삼거리 · 구암동산 · 외구운마을 · 대성리</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EA%B5%AC%EB%A6%AC%2093%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">51번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>구리수택차고지 → 경동시장앞</b> (72개 정류장) — 구리수택차고지 · 수택고교.SK신일.우남아파트 · 태영데시앙 · 구리여중고.청소년문화의집 · 동명빌라 · 구종점 · 토평도서관.e편한세상아파트 · 벌말삼거리.상록아파트 · 동명빌라 · 청소년문화의집.우림아파트 · 밀알마트.구리사회복지관.신토평먹자거리 · 럭키아파트 · 행정복지센터.새마을금고 · 한성아파트 · 두산아파트 · 도림초교.이문안 · 구리시청.구리아트홀 · 구리세무서입구.금호아파트 · 삼육고교.구리소방서 · 교문사거리(중) · 딸기원(중) · 동부제일병원.망우역사문화공원(중) · 금란교회(중) · 우림시장.망우사거리(중) · 망우역.망우지구대(중) · 망우역(중) · 상봉역.중랑우체국(중) · 중랑역.동부시장(중) · 중랑교(중) · 삼육서울병원.삼육보건대학교 · 시조사삼거리.회기역 · 떡전교사거리.동대문노인복지관(중) · 청량리미주아파트.동대문세무서(중) · 청량리역환승센터(4번승강장) · 경동시장앞 · 동대문중앙새마을금고 · 현대코아 · 청량리역환승센터(1번승강장) · 청량리미주상가앞 · 서울성심병원 · 휘경동입구 · 삼육서울병원.삼육보건대학교 · 중랑교(중) · 중랑역.동부시장(중) · 상봉역.중랑우체국(중) · 망우역(중) · 망우역.망우지구대(중) · 우림시장.망우사거리(중) · 금란교회(중) · 동부제일병원.망우역사문화공원(중) · 딸기원(중) · 교문사거리 · 구리세무서입구.금호아파트 · 구리시청.구리아트홀 · 덕현아파트후문 · 두산.한가람아파트 · 하나아파트 · 행정복지센터.새마을금고 · 럭키아파트 · 밀알마트.구리사회복지관.신토평먹자거리 · 청소년문화의집.우림아파트 · 동명빌라 · 구종점 · 토평도서관.e편한세상아파트 · 벌말삼거리.상록아파트 · 동명빌라 · 구리여중고.청소년문화의집.성광교회 · 수택고교.SK신일.우남아파트 · 구리수택차고지맞은편 · 환경관리사업소.구리시곤충생태관 · 적환장 · 구리수택차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EA%B5%AC%EB%A6%AC%2051%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">95번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>다산차고지 → 강변역(B)</b> (92개 정류장) — 다산차고지 · 다산리코빌 · 다산자이폴라리스 · 다산반도유보라후문 · 다산반도유보라정문.포레스트2단지 · 다산롯데캐슬.아이파크 · 다산롯데캐슬정문 · 다산역4번출구.경기행복주택 · 한양수자인1차입구 · 유승한내들골든뷰.다산메트로3단지 · 한양수자인2차 · 다산가람초교.벧엘교회 · 유승한내들.e편한세상자이 · 자연앤e편한세상3차정문 · 새봄초.자연앤이편한3차 · 미금중학교.동원베네스트아파트 · 다산1동주민센터앞.플루리움2단지후문 · 다산1동주민센터.해링턴플레이스다산파크 · 도농고앞 · 빙그레앞 · 다산리버팰리체아파트 · 다산해모로.다산센트레빌.롯데아파트 · 롯데백화점(강변역.강동방면)(중) · 새마을금고.구리시장입구 · 남양시장 · 수택1동행정복지센터.축산농협구리지점 · 신정형외과의원 · 검배사거리 · 태영데시앙 · 구리여중고.청소년문화의집 · 청소년문화의집.우림아파트 · 밀알마트.구리사회복지관.신토평먹자거리 · 럭키아파트 · 행정복지센터.새마을금고 · 대림.하나아파트 · 장자호수공원역3번출구.구리.한양아파트 · 장자호수공원역2번출구.교문.우성아파트 · 백문초교.교문중학교 · 구리경찰서 · 한다리마을 · 아치울마을 · 챔피언스파크.동사골 · 우미내검문소.고구려대장간마을 · 워커힐입구 · 워커힐아파트.광장동 · 광나루역.극동아파트 · 광장동현대아파트앞 · 현대아파트앞 · 강변역(B) · 현대아파트앞 · 광장동현대아파트앞 · 광나루역.극동아파트 · 워커힐아파트앞 · 우미내검문소.고구려대장간마을 · 챔피언스파크.동사골 · 아치울마을 · 한다리마을 · 금호아파트.구리경찰서 · 장자호수공원역1번출구.장자초중학교.동양아파트 · 장자호수공원역4번출구.LG원앙.한성아파트 · 대림한숲아파트 · 행정복지센터.새마을금고 · 럭키아파트 · 밀알마트.구리사회복지관.신토평먹자거리 · 청소년문화의집.우림아파트 · 구리여중고.청소년문화의집.성광교회 · 검배사거리 · 신정형외과의원 · 수택1동행정복지센터.축산농협구리지점 · 남양시장.하이스트빌 · 새마을금고.구리시장입구 · 롯데백화점.구리역입구(중) · 롯데아파트.다산센트레빌.다산해모로 · 다산리버팰리체아파트 · 빙그레 · 도농고앞 · 다산1동주민센터.해링턴플레이스다산파크 · 다산1동주민센터앞.플루리움2단지후문 · 미금중학교.동원베네스트아파트 · 새봄초.자연앤이편한3차 · e편한세상다산정문 · 유승한내들.e편한세상자이 · 다산가람초교.벧엘교회 · 한양수자인2차 · 다산메트로3단지.유승한내들골든뷰 · 한양수자인1차입구 · 다산역4번출구.경기행복주택 · 다산롯데캐슬정문 · 다산아이파크.롯데캐슬 · 다산반도유보라.롯데캐슬 · 다산자이폴라리스.다산자이 · 모두랑근린공원.다산진건데시앙</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EA%B5%AC%EB%A6%AC%2095%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">1115-6번 <span class="meta">직행좌석버스</span></p>
+<p class="desc"><b>농수산물시장 → 잠실광역환승센터</b> (45개 정류장) — 농수산물시장 · 인창해모로아파트후문.농협하나로마트 · 인창해모로아파트 · 동창마을.해모로.어울림아파트 · 시립동구어린이집 · 우리나라최대왕릉군인동구릉 · 동구릉역3번출구.건영.성원아파트 · 동구릉역2번출구.최촌마을 · 배탈고개.일신건영아파트 · 인창동행정복지센터.문화센터 · 교문사거리.인창초교 · 한양대구리병원.새마을금고(중) · 돌다리.구리전통시장(중) · 롯데백화점.구리역입구(중) · 한양수자인구리역 · 수택주공뜨란채.남양아파트 · 리버프라임토평 · 태영데시앙 · 구리여중고.청소년문화의집 · 동명빌라 · 구종점 · 벌말.돌섬 · 토평정수장 · 잠실광역환승센터 · 토평정수장 · 벌말.돌섬 · 벌말삼거리.상록아파트 · 동명빌라 · 구리여중고.청소년문화의집.성광교회 · 리버프라임토평 · 수택주공뜨란채.남양아파트 · 롯데백화점.구리역입구(청량리.인창동방면)(중) · 돌다리.구리전통시장(중) · 한양대구리병원(중) · 교문사거리.한양대구리병원후문 · 인창동행정복지센터.문화센터 · 배탈고개.일신건영아파트 · 동구릉역1번출구.최촌마을 · 동구릉역4번출구.구리문화원.원일가대라곡아파트 · 우리나라최대왕릉군인동구릉 · 인창어울림아파트정문 · 동창마을.해모로.어울림아파트 · 인창해모로아파트 · 인창해모로아파트후문 · 농수산물시장</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EA%B5%AC%EB%A6%AC%201115-6%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">1650번 <span class="meta">직행좌석버스</span></p>
+<p class="desc"><b>구리수택차고지 → 안양역</b> (65개 정류장) — 구리수택차고지 · 수택고교.SK신일.우남아파트 · 태영데시앙 · 구리여중고.청소년문화의집 · 동명빌라 · 구종점 · 벌말.돌섬 · 토평정수장 · 테크노마트앞.강변역(C) · 잠실역.잠실대교남단(중) · 석촌호수.한솔병원(중) · 석촌역(중) · 송파역(중) · 가락시장.가락시장역(중) · 문정로데오거리입구(중) · 문정법조단지.건영아파트(중) · 장지역.가든파이브(중) · 가천대 · 의왕청계영업소 · 농수산물시장 · 무궁화코오롱.건영아파트 · 무궁화한양아파트.방축사거리 · 목련마을 · 범계사거리 · 부흥고등학교 · 관악타운 · 이마트.비산사거리.평촌래미안푸르지오2문 · 안양역푸르지오더샵.비산대교 · 우체국사거리.안양초교.중화한방병원 · 남부시장 · 안양1번가.안양고용센터 · 안양역 · 안양시외버스정류소.교보생명.댕리단길 · 포스빌.안양고용센터 · 벽산상가.2001아울렛 · 우체국사거리.안양초교.중화한방병원 · 래미안메가트리아상가앞.비산대교 · 비산농협 · 비산한화꿈에그린아파트.비산사거리 · 비산힐스테이트 · 부흥고등학교.임광아파트 · 범계사거리 · 내촌마을 · 평촌트리지아2단지.방축사거리 · 태영아파트 · 농수산물시장 · 의왕청계영업소 · 가천대 · 복정역1번출구 · 장지역.가든파이브(중) · 문정법조단지.건영아파트(중) · 문정로데오거리입구(중) · 가락시장.가락시장역(중) · 송파역(중) · 석촌역(중) · 석촌호수.한솔병원(중) · 잠실역.잠실대교남단(중) · 테크노마트앞.강변역(D) · 토평정수장 · 벌말.돌섬 · 벌말삼거리.상록아파트 · 동명빌라 · 구리여중고.청소년문화의집.성광교회 · 수택고교.SK신일.우남아파트 · 구리수택차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EA%B5%AC%EB%A6%AC%201650%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">92번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>내촌차고지대기(미정차) → 강변역(B)</b> (192개 정류장) — 내촌차고지 · 음현1리내촌중학교 · 음현4리은고개 · 음현2리.매화동.주금산입구 · 음현2리 · 음현3리 · 원팔야리 · 도곡마을.늘봄웨딩홀부페 · 광릉초교후문 · 검단마을입구 · 신창아파트.광릉중학교 · 중말슈퍼 · 진벌리차고지 · 진광전원교회 · 경복대 · 주리골 · 메주골 · 삼부르네상스아파트.닥내미 · 주리골입구 · 주곡2교 · 신도브래뉴아파트.진접역 · 주곡초중교.신안인스빌아파트 · 휴먼시아아파트 · 주곡초중교.신안인스빌아파트 · 신도브래뉴아파트.진접역 · 진접역6번출구.삼성프라자.지안빌딩 · 신영지웰.원일플로라아파트 · 반도유보라아파트 · 풍양중.진접고등학교 · 신안인스빌.자연앤어울림아파트 · 남양휴튼아파트.진접우체국.풍양보건소입구 · 남양주북부경찰서.장현대교 · 주공아파트 · 봉현마을.현대병원 · 봉현마을.광동중고등학교 · 장현리입구 · 청암레미콘 · 비냥 · 내동마을.한신아파트 · 내각농협 · 대궐터.내각리 · 풍양초등학교 · 내각삼거리.자연사박물관 · 현창마을 · 밤섬유원지 · 동촌마을 · 원내곡 · 영서마을 · 전도치마을 · 임송마을입구.임송삼거리 · 뱅이삼거리.뱅이다리 · 퇴계원고등학교.금호아파트.뱅이마루터 · 관사.일신건영.새마을금고 · 퇴계원초등학교 · 퇴계원중학교 · 퇴계원농협.먹자골목 · 퇴계원극동아파트.세란병원.엘병원 · 퇴계원다리 · 사노리나들목 · 양지마을.내양초교.시립노인요양원 · 두레물골 · 사노리안말 · 구리시립묘지 · 돌무들 · 샘말.성신양회 · 동창마을.해모로.어울림아파트 · 시립동구어린이집 · 우리나라최대왕릉군인동구릉 · 동구릉역3번출구.건영.성원아파트 · 인창주공1단지.현대아파트입구 · 인창삼보아파트 · 구리고용복지플러스센터.인창중앙공원 · 구리역7번출구.환승센터.인창어반포레 · 새마을금고.구리시장입구 · 남양시장 · 수택1동행정복지센터.축산농협구리지점 · 신정형외과의원 · 검배사거리 · 태영데시앙 · 구리여중고.청소년문화의집 · 청소년문화의집.우림아파트 · 밀알마트.구리사회복지관.신토평먹자거리 · 럭키아파트 · 행정복지센터.새마을금고 · 한성아파트 · 두산아파트 · 덕현한가람아파트 · 교문아파트.교문중학교 · 백문초교.교문중학교 · 구리경찰서 · 한다리마을 · 아치울마을 · 챔피언스파크.동사골 · 우미내검문소.고구려대장간마을 · 워커힐입구 · 워커힐아파트.광장동 · 광나루역.극동아파트 · 광장동현대아파트앞 · 현대아파트앞 · 강변역(B) · 현대아파트앞 · 광장동현대아파트앞 · 광나루역.극동아파트 · 워커힐아파트앞 · 우미내검문소.고구려대장간마을 · 챔피언스파크.동사골 · 아치울마을 · 한다리마을 · 금호아파트.구리경찰서 · 교문아파트.교문중학교 · 덕현한가람아파트 · 두산.한가람아파트 · 하나아파트 · 행정복지센터.새마을금고 · 럭키아파트 · 밀알마트.구리사회복지관.신토평먹자거리 · 청소년문화의집.우림아파트 · 구리여중고.청소년문화의집.성광교회 · 검배사거리 · 신정형외과의원 · 수택1동행정복지센터.축산농협구리지점 · 남양시장.하이스트빌 · 새마을금고.구리시장입구 · 구리역7번출구.환승센터1번승강장 · 구리고용복지플러스센터 · 인창삼보아파트 · 동구릉역1번출구.인창주공1단지 · 동구릉역4번출구.구리문화원.원일가대라곡아파트 · 우리나라최대왕릉군인동구릉 · 인창어울림아파트정문 · 동창마을.해모로.어울림아파트 · 샘말.성신양회 · 돌무들 · 구리시립묘지 · 사노리안말 · 두레물골 · 언제마을.내양초교.시립노인요양원 · 사노리나들목 · 퇴계원다리 · 퇴계원극동아파트.세란병원.엘병원 · 퇴계원농협.먹자골목 · 퇴계원중학교 · 퇴계원초등학교 · 관사.일신건영.새마을금고 · 퇴계원고등학교.금호아파트.뱅이마루터 · 뱅이삼거리.뱅이다리 · 임송마을입구.임송삼거리 · 전도치마을 · 영서마을 · 원내곡 · 동촌마을 · 밤섬유원지 · 현창마을.자연사박물관 · 풍양초등학교 · 대궐터.내각리 · 대궐터아파트.내각농협 · 내동마을.한신아파트 · 장현리입구 · 봉현마을.주공아파트.광동중고등학교 · 봉현마을.현대병원 · 주공아파트 · 남양주북부경찰서.장현대교 · 진접농협연평지점 · 남양휴튼아파트.진접우체국.풍양보건소입구 · 신안인스빌.자연앤어울림아파트 · 풍양중.진접고등학교 · 반도유보라아파트 · 신영지웰.원일플로라아파트 · 진접역5번출구.삼성프라자.지안빌딩 · 신도브래뉴아파트.진접역 · 주곡초중교.신안인스빌아파트 · 휴먼시아아파트 · 주곡초중교.신안인스빌아파트 · 신도브래뉴아파트.진접역 · 주곡2교 · 삼부르네상스아파트.닥내미 · 메주골 · 주리골 · 경복대학 · 진광전원교회 · 진벌리차고지 · 중말슈퍼 · 신창아파트.광릉중학교 · 검단마을입구 · 광릉초교후문 · 도곡마을.늘봄웨딩홀부페 · 원팔야리 · 음현3리 · 음현2리 · 음현2리.매화동.주금산입구 · 음현4리은고개 · 내촌차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EA%B5%AC%EB%A6%AC%2092%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+</div></main>
+<footer><div class="wrap">
+<h2>이 사이트의 가이드</h2>
+<ul>
+<li><a href="https://seosan-info.github.io/guri/">🏠 구리시 생활정보</a></li><li><a href="https://seosan-info.github.io/guri/guide/">가이드 전체</a></li><li><a href="https://seosan-info.github.io/guri/guide/hospital/">🏥 병의원·약국</a></li><li><a href="https://seosan-info.github.io/guri/guide/mart/">🛒 마트·편의</a></li><li><a href="https://seosan-info.github.io/guri/guide/sports/">💪 운동·체육</a></li><li><a href="https://seosan-info.github.io/guri/guide/kids/">🛝 놀이터·키즈</a></li><li><a href="https://seosan-info.github.io/guri/guide/trip/">🚗 아이 나들이</a></li><li><a href="https://seosan-info.github.io/guri/guide/event/">🎉 축제·공연</a></li><li><a href="https://seosan-info.github.io/guri/guide/deal/">🎁 내주변할인</a></li><li><a href="https://seosan-info.github.io/guri/guide/bus/">🚌 버스노선표</a></li><li><a href="https://seosan-info.github.io/guri/guide/dong/">🏘️ 동·읍·면별 7곳</a></li>
+</ul>
+<p class="fine">구리시 생활정보는 병의원·약국, 마트·편의점, 운동·시설, 놀이터·키즈카페, 아이 나들이, 축제·공연, 할인 이벤트, 버스노선표를 한 장에 모은 동네 생활정보 사이트입니다. 이 페이지는 검색으로 바로 찾아올 수 있도록 같은 자료를 이름·주소·전화와 함께 정리한 것입니다. 영업시간·요금·운행 시각은 바뀔 수 있으니 방문 전에 원본 사이트나 해당 업소에 확인하세요.</p>
+</div></footer>
+</body>
+</html>
