@@ -1038,7 +1038,7 @@ def build_trip_page(site: Site, tabs: list):
     desc = (f"{site.label} 아이랑 갈 만한 곳 {fmt(len(items))}곳 — 기준점에서 차로 3시간 안. "
             f"1시간 이내 {fmt(len([k for k in items if k.get('band')=='1h']))}곳, 1~2시간 {fmt(len([k for k in items if k.get('band')=='2h']))}곳, 2~3시간 {fmt(len([k for k in items if k.get('band')=='3h']))}곳을 권역별로 정리했습니다.")
     h1 = f"{site.label}에서 차로 3시간 안 아이 나들이 {fmt(len(items))}곳"
-    lead = f"{site.label}을 기준으로 차로 1시간·2시간·3시간 안에 닿는 아이 나들이 장소 {fmt(len(items))}곳입니다. 요금과 운영시간, 실내·야외 여부를 함께 적었습니다."
+    lead = f"{site.label} 기준으로 차로 1시간·2시간·3시간 안에 닿는 아이 나들이 장소 {fmt(len(items))}곳입니다. 요금과 운영시간, 실내·야외 여부를 함께 적었습니다."
     body = []
     for band, blabel in BAND_LABEL.items():
         arr = [k for k in items if k.get("band") == band]
@@ -1336,7 +1336,7 @@ def build_dong_index(site: Site):
     desc = (f"{site.label} {n}개 동·읍·면의 병원·약국·마트·편의점·놀이터·키즈카페·아이 나들이와 주변 버스 정류장을 "
             f"동네별로 나눠 정리했습니다. 사는 동네 이름을 누르면 이름·주소·전화·영업시간을 한 번에 볼 수 있습니다.")
     h1 = f"{site.label} 동·읍·면별 생활정보 ({fmt(n)}개 동네)"
-    lead = (f"{site.label}을 동·읍·면 단위로 나눠, 그 동네에 있는 병의원·약국·마트·편의점·운동시설·놀이터·키즈카페와 "
+    lead = (f"{(site.label[:-1] if site.label.endswith('시') else site.label)}를 동·읍·면 단위로 나눠, 그 동네에 있는 병의원·약국·마트·편의점·운동시설·놀이터·키즈카페와 "
             f"아이 나들이를 모았습니다. 수록 장소 {fmt(tot)}곳.")
     body = ['<h2>동·읍·면 목록</h2>',
             '<p class="note">수록이 많은 동네부터 적었습니다. 동네 이름을 누르면 그 동네 전체 목록으로 갑니다.</p>']
